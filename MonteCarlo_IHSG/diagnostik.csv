@@ -1,0 +1,10 @@
+item,window_days,value
+mape_naif_pct,0,3.2370
+volatilitas_realisasi_harian_pct,0,28.8180
+volatilitas_realisasi_horizon_pct,0,31.6850
+sigma_estimasi_rata2_pct,126,24.1923
+mu_estimasi_rata2_pct,126,-20.2337
+sigma_estimasi_rata2_pct,252,22.9359
+mu_estimasi_rata2_pct,252,-2.8457
+sigma_estimasi_rata2_pct,1260,15.8798
+mu_estimasi_rata2_pct,1260,4.6078
